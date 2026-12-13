@@ -1,4 +1,4 @@
-# Death2Studio 0.4.7
+# Death2Studio 0.4.8
 
 Death2Studio is a Windows x64 tool for writing DAX queries, exploring Power BI semantic models, inspecting results, and measuring query performance. The desktop app uses Rust and egui. Its bundled .NET companion uses ADOMD.NET and Analysis Services Management Objects.
 
@@ -29,6 +29,16 @@ Click **Home → Run** or press **Ctrl+Enter**, then open **Results**. The resul
 - **Format query** sends selected DAX, or the whole query when there is no selection, to SQLBI’s online formatter. It needs internet access. [SQLBI DAX Formatter](https://www.daxformatter.com/)
 - **Home → Find / Replace** or **Ctrl+F** opens case-sensitive search and replacement. **Home → Query builder** lets you select model fields and measures to generate a query you can inspect and edit.
 - The theme button near the upper-left switches between light and dark. Death2Studio remembers this preference locally.
+
+## AI Chat
+
+Open **Home → AI Chat**, choose **OpenAI** or **Claude**, and expand **API key and model ID**. Enter your provider API key and click **Save key**. Death2Studio stores the key in Windows Credential Manager and loads the model list. Select a model, use **Refresh models** to update the list, or enter a compatible model ID manually. Use **Remove saved key** to remove the local credential. API access and billing are managed by your provider. [OpenAI API billing](https://help.openai.com/en/articles/9039756-managing-billing-for-chatgpt-and-the-api-platform) · [Claude API billing](https://support.claude.com/en/articles/9876003-why-is-claude-api-usage-billed-separately-from-my-paid-claude-plan)
+
+1. Optionally attach **Model schema** and **Current editor query** under **Context sent with your message**. Both start unchecked. For a large model, enter comma-separated table-name filters to focus the schema excerpt. Use **Preview attachment** to see exactly what will be attached.
+2. Enter a question and click **Send**. For example, ask for a DAX query that summarizes a measure by region. Responses stream into the pane. **Stop** cancels the local request, and **Clear chat** resets the current tab’s conversation.
+3. When a reply contains a DAX block, choose **Open in new tab** to review and run it yourself, or **Set as comparison candidate** to load it into the current tab’s **Compare** pane. The second action replaces the candidate text only. Set the baseline and run the comparison when ready.
+
+Your prompt, recent completed turns for the selected provider, and any enabled attachments are sent to that provider. Schema attachments may contain object names, data types, and excerpts of measure expressions. The integration does not attach result rows, run suggested queries, or change the model. The app keeps chat in memory for the current tab. Provider retention settings and terms govern the data sent to the API.
 
 ## Tabs, workspaces, and Query Library
 
