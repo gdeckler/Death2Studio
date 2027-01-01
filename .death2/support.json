@@ -1,0 +1,182 @@
+{
+  "id": "death2studio",
+  "repo": "Death2Studio",
+  "repoId": 1494453672,
+  "ownerId": 14352511,
+  "name": "Death2Studio",
+  "aliases": [
+    "D2S",
+    "Death 2 Studio"
+  ],
+  "platform": "windows-x64",
+  "lifecycle": "public",
+  "manual": ".death2/support.json",
+  "stable": "0.4.8",
+  "versions": [
+    {
+      "label": "0.4.8",
+      "channel": "stable",
+      "commit": "9a845ecc3331a5119e04a5151b3287a9a6c534d8",
+      "tag": null,
+      "date": null
+    }
+  ],
+  "documents": [
+    {
+      "id": "install",
+      "title": "Install Death2Studio in Power BI External Tools",
+      "keywords": "missing button executable not found repair setup restart",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "installation",
+      "source": "0.4.8",
+      "scope": {
+        "exact": "0.4.8"
+      },
+      "path": "support/install.md"
+    },
+    {
+      "id": "connect",
+      "title": "Connect the portable app to a local report",
+      "keywords": "zip companion runtime refresh missing port model selector",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "troubleshooting",
+      "source": "0.4.8",
+      "scope": {
+        "exact": "0.4.8"
+      },
+      "path": "support/connect.md"
+    },
+    {
+      "id": "remote",
+      "title": "Select a remote server and catalog",
+      "keywords": "XMLA endpoint Azure Analysis Services connection",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "guide",
+      "source": "0.4.8",
+      "scope": {
+        "exact": "0.4.8"
+      },
+      "path": "support/remote.md"
+    },
+    {
+      "id": "run",
+      "title": "Run a first DAX query",
+      "keywords": "Ctrl Enter verify connection results editor",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "guide",
+      "source": "0.4.8",
+      "scope": {
+        "exact": "0.4.8"
+      },
+      "path": "support/run.md"
+    },
+    {
+      "id": "completion",
+      "title": "Insert DAX suggestions and generate a query",
+      "keywords": "autocomplete IntelliSense fields Ctrl Space query builder",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "guide",
+      "source": "0.4.8",
+      "scope": {
+        "exact": "0.4.8"
+      },
+      "path": "support/completion.md"
+    },
+    {
+      "id": "restore",
+      "title": "Why a reopened query shows old text",
+      "keywords": "restore tabs startup workspace unsaved changes recovery",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "troubleshooting",
+      "source": "0.4.8",
+      "scope": {
+        "exact": "0.4.8"
+      },
+      "path": "support/restore.md"
+    },
+    {
+      "id": "timings",
+      "title": "Recover missing query plans and server timings",
+      "keywords": "FE SE split trace storage engine formula engine",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "troubleshooting",
+      "source": "0.4.8",
+      "scope": {
+        "exact": "0.4.8"
+      },
+      "path": "support/timings.md"
+    },
+    {
+      "id": "capture",
+      "title": "Capture DAX from a Power BI visual",
+      "keywords": "all queries live trace Performance Analyzer JSON",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "guide",
+      "source": "0.4.8",
+      "scope": {
+        "exact": "0.4.8"
+      },
+      "path": "support/capture.md"
+    },
+    {
+      "id": "compare",
+      "title": "Compare baseline and candidate queries",
+      "keywords": "benchmark results match ORDER BY cold warm cache",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "guide",
+      "source": "0.4.8",
+      "scope": {
+        "exact": "0.4.8"
+      },
+      "path": "support/compare.md"
+    },
+    {
+      "id": "vpax",
+      "title": "Inspect model metrics offline with VPAX",
+      "keywords": "obfuscated snapshot dictionary ovpax inspect CLI",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "guide",
+      "source": "0.4.8",
+      "scope": {
+        "exact": "0.4.8"
+      },
+      "path": "support/vpax.md"
+    },
+    {
+      "id": "roles",
+      "title": "Test a model role in a separate session",
+      "keywords": "role security impersonation metadata default benchmark",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "guide",
+      "source": "0.4.8",
+      "scope": {
+        "exact": "0.4.8"
+      },
+      "path": "support/roles.md"
+    },
+    {
+      "id": "export",
+      "title": "Export more than 1000 rows from Results",
+      "keywords": "preview limit full CSV TSV JSON XLSX blanks",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "guide",
+      "source": "0.4.8",
+      "scope": {
+        "exact": "0.4.8"
+      },
+      "path": "support/export.md"
+    }
+  ]
+}
